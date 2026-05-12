@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klondike Solitaire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game">
+        <nav>
+            <div class="left">
+                <span><img src="img/bear.png" alt="Loading" width="60px" height="50px"></span>
+                <h2>Klondike Solitaire</h2>
+            </div>
+            <div class="right">
+                <div class="moves">Moves: <span id="moves-count">0</span></div>
+                <div class="score">Score: <span id="score-count">0</span></div>
+                <div class="timer">Time: <span id="timer">0:00</span></div>
+                <div class="btn">
+                    <img src="img/FullScreenArrow.png" alt="Loading" width="75" height="65">
+                </div>
+            </div>
+        </nav>
+        <div class="container">
+            <div class="top-row">
+                <div class="stack display">
+                    <div class="pile" id="stock" onclick="dealDeck()"></div>
+                    <div class="pile" id="waste-pile"></div>
+                </div>
+                <div class="foundations display">
+                    <div class="pile" id="foundation-0" onclick="handleFoundationClick(0)"></div>
+                    <div class="pile" id="foundation-1" onclick="handleFoundationClick(1)"></div>
+                    <div class="pile" id="foundation-2" onclick="handleFoundationClick(2)"></div>
+                    <div class="pile" id="foundation-3" onclick="handleFoundationClick(3)"></div>
+                </div>
+            </div>
+            <div class="tableaus display">
+                <div class="pile" id="tableau-0" onclick="handleTableauClick(0)"></div>
+                <div class="pile" id="tableau-1" onclick="handleTableauClick(1)"></div>
+                <div class="pile" id="tableau-2" onclick="handleTableauClick(2)"></div>
+                <div class="pile" id="tableau-3" onclick="handleTableauClick(3)"></div>
+                <div class="pile" id="tableau-4" onclick="handleTableauClick(4)"></div>
+                <div class="pile" id="tableau-5" onclick="handleTableauClick(5)"></div>
+                <div class="pile" id="tableau-6" onclick="handleTableauClick(6)"></div>
+            </div>
+        </div>
+        <footer class="foot">
+            <div class="check" onclick="resetGame()">
+                <div>
+                    <img src="img/new.png" alt="Loading" width="50px" height="40px">
+                </div>
+                <h4>New Game</h4>
+            </div>
+            <div class="check">
+                <div><img src="img/hint.png" alt="Loading" width="40px" height="40px"></div>
+                <h4>Hint</h4>
+            </div>
+            <div class="check">
+                <div>
+                    <img src="img/undoAll.png" alt="Loading" width="40px" height="40px">
+                </div>
+                <h4>Undo All</h4>
+            </div>
+            <div class="check" onclick="undoMove()">
+                <div>
+                    <img src="img/undo.png" alt="Loading" width="50px" height="40px">
+                </div>
+                <h4>Undo</h4>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
